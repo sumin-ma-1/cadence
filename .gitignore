@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.env
+results_mock/
+results/tables/
+data/bigbench_date_understanding.json
